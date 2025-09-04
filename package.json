@@ -1,0 +1,20 @@
+{
+  "name": "gemini-pw-bdd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npx tsx tests/runner.ai.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@google/genai": "^1.16.0",
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "@playwright/mcp": "^0.0.36",
+    "@types/node": "^24.3.0",
+    "dotenv": "^17.2.2",
+    "tsx": "^4.20.5"
+  }
+}
